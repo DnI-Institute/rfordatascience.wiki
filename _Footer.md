@@ -1,0 +1,1 @@
+![Dni Institute](http://dni-institute.in/images/dnilgo.png)
